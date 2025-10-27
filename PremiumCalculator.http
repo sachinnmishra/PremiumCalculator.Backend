@@ -1,0 +1,6 @@
+@PremiumCalculator_HostAddress = http://localhost:5018
+
+GET {{PremiumCalculator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
